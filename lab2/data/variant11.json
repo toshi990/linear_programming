@@ -1,0 +1,142 @@
+{
+  "student": {
+    "group": 517,
+    "N": 21,
+    "Q": 1,
+    "Y": 26
+  },
+  "variant": 11,
+  "seed": 10121,
+  "quantity_unit": "контейнеры за неделю",
+  "cost_unit": "тыс. руб. за контейнер",
+  "ports": [
+    {
+      "id": "П1",
+      "supply": 65,
+      "demand": 0,
+      "position": [
+        0,
+        1.3
+      ]
+    },
+    {
+      "id": "П2",
+      "supply": 60,
+      "demand": 0,
+      "position": [
+        0,
+        -1.3
+      ]
+    },
+    {
+      "id": "П3",
+      "supply": 0,
+      "demand": 0,
+      "position": [
+        2,
+        1.3
+      ]
+    },
+    {
+      "id": "П4",
+      "supply": 0,
+      "demand": 0,
+      "position": [
+        2,
+        -1.3
+      ]
+    },
+    {
+      "id": "П5",
+      "supply": 0,
+      "demand": 45,
+      "position": [
+        4,
+        1.3
+      ]
+    },
+    {
+      "id": "П6",
+      "supply": 0,
+      "demand": 50,
+      "position": [
+        4,
+        -1.3
+      ]
+    }
+  ],
+  "arcs": [
+    {
+      "from": "П1",
+      "to": "П3",
+      "capacity": 55,
+      "cost": 1.27
+    },
+    {
+      "from": "П1",
+      "to": "П4",
+      "capacity": 30,
+      "cost": 0.75
+    },
+    {
+      "from": "П2",
+      "to": "П3",
+      "capacity": 30,
+      "cost": 6.01
+    },
+    {
+      "from": "П2",
+      "to": "П4",
+      "capacity": 50,
+      "cost": 2.04
+    },
+    {
+      "from": "П3",
+      "to": "П4",
+      "capacity": 20,
+      "cost": 1.11
+    },
+    {
+      "from": "П4",
+      "to": "П3",
+      "capacity": 20,
+      "cost": 1.46
+    },
+    {
+      "from": "П3",
+      "to": "П5",
+      "capacity": 35,
+      "cost": 0.99
+    },
+    {
+      "from": "П3",
+      "to": "П6",
+      "capacity": 35,
+      "cost": 4.03
+    },
+    {
+      "from": "П4",
+      "to": "П5",
+      "capacity": 25,
+      "cost": 2.62
+    },
+    {
+      "from": "П4",
+      "to": "П6",
+      "capacity": 40,
+      "cost": 1.32
+    },
+    {
+      "from": "П1",
+      "to": "П5",
+      "capacity": 15,
+      "cost": 8.12
+    },
+    {
+      "from": "П2",
+      "to": "П6",
+      "capacity": 10,
+      "cost": 9.05
+    }
+  ]
+}
