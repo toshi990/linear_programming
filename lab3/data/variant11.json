@@ -1,0 +1,128 @@
+{
+  "student": {
+    "group": 517,
+    "N": 21,
+    "Q": 1,
+    "Y": 26
+  },
+  "variant": 11,
+  "seed": 10121,
+  "period_hours": 1,
+  "demand": [
+    80,
+    100,
+    85,
+    140,
+    180,
+    200,
+    190,
+    160,
+    145,
+    110,
+    95,
+    80
+  ],
+  "generators": [
+    {
+      "id": "Г1",
+      "min_power": 25,
+      "max_power": 90,
+      "variable_cost": 2.16,
+      "running_cost": 13.38,
+      "startup_cost": 75.32,
+      "initial_on": 0
+    },
+    {
+      "id": "Г2",
+      "min_power": 15,
+      "max_power": 65,
+      "variable_cost": 2.92,
+      "running_cost": 8.22,
+      "startup_cost": 46.63,
+      "initial_on": 0
+    },
+    {
+      "id": "Г3",
+      "min_power": 10,
+      "max_power": 45,
+      "variable_cost": 4.21,
+      "running_cost": 4.95,
+      "startup_cost": 29.61,
+      "initial_on": 0
+    },
+    {
+      "id": "Г4",
+      "min_power": 5,
+      "max_power": 30,
+      "variable_cost": 6.03,
+      "running_cost": 3.09,
+      "startup_cost": 12.67,
+      "initial_on": 0
+    }
+  ],
+  "available_power": [
+    [
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90,
+      90
+    ],
+    [
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65,
+      65
+    ],
+    [
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45,
+      45
+    ],
+    [
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30,
+      30
+    ]
+  ],
+  "units": {
+    "power": "МВт",
+    "energy": "МВт·ч",
+    "cost": "тыс. руб.",
+    "variable_cost": "тыс. руб./МВт·ч",
+    "running_cost": "тыс. руб./ч"
+  }
+}
