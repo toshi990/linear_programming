@@ -1,0 +1,27 @@
+Writing the model to /Users/sashka/PycharmProjects/linear_programming/lab3/results/formulations/common_1000/lp.lp
+LP has 252 rows; 144 cols; 568 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 9e+04]
+  Cost    [2e+00, 8e+01]
+  Bound   [1e+00, 9e+01]
+  RHS     [1e+00, 2e+02]
+Presolving model
+252 rows, 144 cols, 568 nonzeros 0s
+Initial sweep identifies 0 + 4 + 0 = 4 / 252 empty + singleton + redundant rows
+Considering dependency of 9 equations in 36 variables with 45 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+230 rows, 137 cols, 534 nonzeros 0s
+Presolve reductions: rows 230(-22); columns 137(-7); nonzeros 534(-34) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     5.2920000000e+02 Pr: 12(532.812) 0.0s
+         48     3.9102261522e+03 Pr: 0(0) 0.0s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 48
+Objective value     :  3.9102261522e+03
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.01

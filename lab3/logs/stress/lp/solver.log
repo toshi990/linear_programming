@@ -1,0 +1,15 @@
+Writing the model to /Users/sashka/PycharmProjects/linear_programming/lab3/results/stress/lp/solver.lp
+LP has 252 rows; 144 cols; 566 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 9e+01]
+  Cost    [2e+00, 8e+01]
+  Bound   [1e+00, 9e+01]
+  RHS     [1e+00, 2e+02]
+Presolving model
+252 rows, 144 cols, 566 nonzeros 0s
+Initial sweep removes 0 + 2 = 2 / 144 empty + fixed columns
+Initial sweep identifies 2 + 6 + 0 = 8 / 252 empty + singleton + redundant rows
+Problem status detected on presolve: Infeasible
+Model status        : Infeasible
+Objective value     :  0.0000000000e+00
+HiGHS run time      :          0.00

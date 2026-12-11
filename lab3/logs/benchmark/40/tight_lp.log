@@ -1,0 +1,27 @@
+Writing the model to /Users/sashka/PycharmProjects/linear_programming/lab3/results/benchmark/40/tight_lp.lp
+LP has 2412 rows; 1440 cols; 5680 nonzeros
+Coefficient ranges:
+  Matrix  [1e+00, 1e+02]
+  Cost    [2e+00, 8e+01]
+  Bound   [1e+00, 1e+02]
+  RHS     [1e+00, 2e+03]
+Presolving model
+2412 rows, 1440 cols, 5680 nonzeros 0s
+Initial sweep identifies 0 + 40 + 0 = 40 / 2412 empty + singleton + redundant rows
+Considering dependency of 12 equations in 480 variables with 492 nonzeros
+Dependent equations search removed 0 equations and 0 nonzeros
+2292 rows, 1400 cols, 5480 nonzeros 0s
+Presolve reductions: rows 2292(-120); columns 1400(-40); nonzeros 5480(-200) 
+Solving the presolved LP
+Choosing to use dual simplex solver
+Using dual simplex solver
+  Iteration        Objective     Infeasibilities num(sum)
+          0     0.0000000000e+00 Pr: 12(7807.1) 0.0s
+        405     4.1901174451e+04 Pr: 0(0) 0.0s
+Performed postsolve
+Solving the original LP from the solution after postsolve
+Model status        : Optimal
+Simplex   iterations: 405
+Objective value     :  4.1901174451e+04
+P-D objective error :  0.0000000000e+00
+HiGHS run time      :          0.02
